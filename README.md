@@ -28,4 +28,4 @@ Software engineering specialist at Magalu Cloud, in São Paulo, with over `${new
 
 ---
 
-[teles.dev.br](https://teles.dev.br) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/telesdev/) &nbsp;·&nbsp; ![dev antifascista](https://img.shields.io/badge/dev-antifascista-red)
+[teles.dev.br](https://teles.dev.br) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/telesdev/) &nbsp;·&nbsp; ![dev antifascista](https://img.shields.io/badge/dev-antifascista-red) [![Deixe um recado para mim no Gitkut](https://api.gitkut.com/api/profiles/teles/badge.svg?lang=pt-BR)](https://gitkut.com/teles)
