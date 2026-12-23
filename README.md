@@ -1,34 +1,31 @@
-### Hello World, I'm Teles 👋
+<div align="center">
 
-![Antifascist badge](https://img.shields.io/badge/dev-antifascista-red)
-[![LinkedIn Badge](https://img.shields.io/badge/-telesdev-blue?logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/telesdev/)](https://www.linkedin.com/in/jotateles/)
-[![Leave me a scrap on Gitkut](https://api.gitkut.com/api/profiles/teles/badge.svg?lang=en)](https://gitkut.com/teles)
+<a href="https://gitkut.com/teles"><img src="https://api.gitkut.com/api/profiles/teles/badge-card.svg?lang=en" width="440" alt="Teles on Gitkut. Leave me a scrap at gitkut.com/teles"></a>
 
-<img src="https://openclipart.org/download/216306/jotateles.svg" align="left" width="240">
-<img src="https://readme-typing-svg.demolab.com?font=Roboto&pause=1000&color=1F2328&vCenter=true&random=false&width=460&height=32&lines=%F0%9F%A7%91%E2%80%8D%F0%9F%8E%A8+Creative+Software+Engineer;%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB+Senior+Frontend+Developer;%F0%9F%9B%A0%EF%B8%8F+JavaScript%2C+TypeScript%2C+Vue%2C+React%2C+and+more..." alt="Typing SVG" />
-I am a passionate web developer with over `${new Date().getFullYear() - 1988}` years of life experience and a deep love for coding and technology. From the days when IE6 was cutting-edge to today's modern web, I've been honing my skills and expanding my knowledge. While I adore writing code, I believe that people are at the heart of every successful project. Building meaningful connections and collaborating with others is what truly inspires me.
+### Hi, I'm Teles 👋 I'm building [Gitkut](https://gitkut.com)
 
-* 👨‍💻 Professional web developer since the days when IE6 was innovative
-* 🚘 Former used car salesman
-* 👄 Self-proclaimed mediocre programmer (but always learning)
-* 👨‍🎨 Amateur poet at [Verses of the World](https://www.versosdomundo.com.br/livro)
-* 🏘️ Senior Software Engineer
-* 🌎 Believer in [free software](https://www.gnu.org/philosophy/free-sw.html) as a great idea and a necessity for society
-* 🆓 Grab a [free app idea here](https://github.com/teles/awesome-ideas)!
+**Your GitHub, but 2004.** A retro profile with your mood, your favorite repos and a scrapbook.
 
-[![Leave me a scrap on Gitkut](https://api.gitkut.com/api/profiles/teles/badge-card.svg?lang=en)](https://gitkut.com/teles)
+**[✍️ Leave me a scrap](https://gitkut.com/teles)** &nbsp;·&nbsp; **[Create your own page](https://gitkut.com)**
 
-### Technologies I Work With:
-* JavaScript, Typescript, ES6 ✅
-* HTML ✅
-* SEO ✅
-* Vue.js ✅
-* React.js ✅
-* AngularJS ✅
-* CSS3, SASS ✅
-* Google Analytics ✅
-* A strong desire to eat pizza :pizza: 
+</div>
 
-### GitHub Stats:
+---
 
-![Teles's GitHub stats](https://github-readme-stats.vercel.app/api?username=teles&show_icons=true)
+**about me**
+
+Software engineering specialist at Magalu Cloud, in São Paulo, with over `${new Date().getFullYear() - 1988}` years of life experience. I work across the stack, with a focus on frontend, SEO and UX: at Viva Decora I helped grow the product from 40 thousand to 10 million monthly users. I adore writing code, but I believe that people are at the heart of every successful project.
+
+**communities**
+
+- 👨‍💻 Web developers since the days when IE6 was innovative
+- 🚘 Former used car salesmen
+- 👄 Self-proclaimed mediocre programmers (but always learning)
+- 👨‍🎨 Amateur poets, see [Verses of the World](http://www.versosdomundo.com.br/livro)
+- 🌎 [Free software](https://www.gnu.org/philosophy/free-sw.html) is a great idea and a necessity for society
+- 🆓 Grab a [free app idea](https://github.com/teles/awesome-ideas) here
+- 🍕 A strong desire to eat pizza
+
+---
+
+[teles.dev.br](https://teles.dev.br) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/telesdev/) &nbsp;·&nbsp; ![dev antifascista](https://img.shields.io/badge/dev-antifascista-red)
